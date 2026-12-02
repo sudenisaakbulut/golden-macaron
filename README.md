@@ -29,8 +29,9 @@ Ladurée Paris estetiğinden ilham alınarak tasarlanmış, lacivert (`navy`), a
 
 <img width="600" alt="Ekran Görüntüsü (177)" src="https://github.com/user-attachments/assets/5cc5ffff-960b-4d39-8b29-64f193116682" />
 <img width="600" alt="Ekran Görüntüsü (178)" src="https://github.com/user-attachments/assets/6a909fb6-7984-4793-affe-1cb2a11f71b9" />
-<img width="600" alt="Ekran Görüntüsü (180)" src="https://github.com/user-attachments/assets/3a450fe8-305e-4eab-a32a-5a1f8b2ca5a8" />
 <img width="600" alt="Ekran Görüntüsü (179)" src="https://github.com/user-attachments/assets/0eefd1a8-724a-41a6-85f1-8b847240364a" />
+<img width="600" alt="Ekran Görüntüsü (180)" src="https://github.com/user-attachments/assets/3a450fe8-305e-4eab-a32a-5a1f8b2ca5a8" />
+
 
 ---
 
