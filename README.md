@@ -1,16 +1,41 @@
-# React + Vite
+# Golden Macaron — Boutique Patisserie Web Interface
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Ladurée Paris estetiğinden ilham alınarak tasarlanmış, lacivert (`navy`), altın (`gold`) ve krem (`cream`) renk paletine sahip lüks butik pastane web arayüzü.
 
-Currently, two official plugins are available:
+🔗 **Canlı Demo:** [golden-macaron-patisserie.netlify.app](https://golden-macaron-patisserie.netlify.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Özellikler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Lüks & Zarif Tasarım Dili:** Klasik Fransız pastane kültürünü yansıtan tipografi ve renk hiyerarşisi.
+- **Tam Ekran Menü Deneyimi (`Menu.jsx`):** Kategori, açıklama ve fiyat bilgilerini dikey eksende sunan, yumuşak geçişli tam ekran menü katmanı.
+- **Bölüm Bazlı Akış:** Ana ekran, hakkımızda hikayesi (`About.jsx`), lezzet seçkisi ve konum/iletişim (`Location.jsx`) bölümleri.
+- **Tam Uyumlu (Responsive) Arayüz:** Mobil, tablet ve masaüstü ekran boyutlarına uyumlu esnek yerleşim.
 
-## Expanding the Oxlint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🛠️ Kullanılan Teknolojiler
+
+- **React** (Bileşen tabanlı mimari)
+- **Vite** (Hızlı geliştirme ve derleme ortamı)
+- **Tailwind CSS** (Özelleştirilmiş renk paleti ve responsive stil yapısı)
+
+---
+
+## 🚀 Kurulum ve Yerel Ortamda Çalıştırma
+
+Projeyi bilgisayarınıza klonlayıp çalıştırmak için terminalde şu adımları izleyin:
+
+```bash
+# Depoyu klonlayın
+git clone [https://github.com/KULLANICI_ADIN/golden-macaron.git](https://github.com/KULLANICI_ADIN/golden-macaron.git)
+
+# Proje klasörüne girin
+cd golden-macaron
+
+# Gerekli paketleri yükleyin
+npm install
+
+# Geliştirme sunucusunu başlatın
+npm run dev
