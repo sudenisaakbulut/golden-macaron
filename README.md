@@ -22,6 +22,13 @@ Ladurée Paris estetiğinden ilham alınarak tasarlanmış, lacivert (`navy`), a
 - **Tailwind CSS** (Özelleştirilmiş renk paleti ve responsive stil yapısı)
 
 ---
+## 📸 Ekran Görüntüleri
+<img width="1920" height="1080" alt="Ekran Görüntüsü (173)" src="https://github.com/user-attachments/assets/426b17d0-169d-4739-8bef-c28e58520e1a" />
+<img width="1920" height="1080" alt="Ekran Görüntüsü (176)" src="https://github.com/user-attachments/assets/4218152a-73ca-4a8b-a3d8-5e5d4f780943" />
+<img width="1920" height="1080" alt="Ekran Görüntüsü (175)" src="https://github.com/user-attachments/assets/cf3afa8c-a9c9-44a6-9fd4-972fadeb51bc" />
+<img width="1920" height="1080" alt="Ekran Görüntüsü (174)" src="https://github.com/user-attachments/assets/46563a6e-2674-439a-a23b-55150ae02e84" />
+
+---
 
 ## 🚀 Kurulum ve Yerel Ortamda Çalıştırma
 
