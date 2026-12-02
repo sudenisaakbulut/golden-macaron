@@ -1,4 +1,4 @@
-# Golden Macaron — Boutique Patisserie Web Interface
+<img width="1920" height="1080" alt="Ekran Görüntüsü (178)" src="https://github.com/user-attachments/assets/9a8c8e79-6768-4f1a-a391-087646257787" /># Golden Macaron — Boutique Patisserie Web Interface
 
 Ladurée Paris estetiğinden ilham alınarak tasarlanmış, lacivert (`navy`), altın (`gold`) ve krem (`cream`) renk paletine sahip lüks butik pastane web arayüzü.
 
@@ -23,10 +23,13 @@ Ladurée Paris estetiğinden ilham alınarak tasarlanmış, lacivert (`navy`), a
 
 ---
 ## 📸 Ekran Görüntüleri
-<img width="1920" height="1080" alt="Ekran Görüntüsü (173)" src="https://github.com/user-attachments/assets/426b17d0-169d-4739-8bef-c28e58520e1a" />
-<img width="1920" height="1080" alt="Ekran Görüntüsü (176)" src="https://github.com/user-attachments/assets/4218152a-73ca-4a8b-a3d8-5e5d4f780943" />
-<img width="1920" height="1080" alt="Ekran Görüntüsü (175)" src="https://github.com/user-attachments/assets/cf3afa8c-a9c9-44a6-9fd4-972fadeb51bc" />
-<img width="1920" height="1080" alt="Ekran Görüntüsü (174)" src="https://github.com/user-attachments/assets/46563a6e-2674-439a-a23b-55150ae02e84" />
+
+<img width="1920" height="1080" alt="Ekran Görüntüsü (180)" src="https://github.com/user-attachments/assets/3a450fe8-305e-4eab-a32a-5a1f8b2ca5a8" />
+<img width="1920" height="1080" alt="Ekran Görüntüsü (179)" src="https://github.com/user-attachments/assets/0eefd1a8-724a-41a6-85f1-8b847240364a" />
+<img width="1920" height="1080" alt="Ekran Görüntüsü (178)" src="https://github.com/user-attachments/assets/6a909fb6-7984-4793-affe-1cb2a11f71b9" />
+<img width="1920" height="1080" alt="Ekran Görüntüsü (177)" src="https://github.com/user-attachments/assets/5cc5ffff-960b-4d39-8b29-64f193116682" />
+
+
 
 ---
 
